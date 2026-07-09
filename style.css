@@ -24,7 +24,7 @@
   --space-4: 18px;
   --space-5: 24px;
   --space-6: 32px;
-  --transition: 220ms ease;
+  --transition: 230ms ease;
 }
 
 :root[data-theme="dark"] {
